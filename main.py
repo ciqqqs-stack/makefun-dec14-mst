@@ -26,8 +26,8 @@ Speed notes (pure Python 3.13 stdlib):
     not connect the graph, the rest is sorted and Kruskal resumes
     with the same union-find state.
 - Kruskal with union by size stored as negative sizes in the
-  parent array and path halving, inlined finds, early exit once
-  n - 1 edges are taken.
+  parent array and path halving, inlined finds, and an early exit
+  the moment n - 1 edges are taken (the tree is complete).
 """
 
 import os
